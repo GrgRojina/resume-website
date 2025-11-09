@@ -1,0 +1,94 @@
+ {% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Rojina Gurung</title>
+    <link  href="{% static '/css/main.css' %}" rel="stylesheet"
+    type="text/css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
+     integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" 
+     crossorigin="anonymous">
+   
+</head>
+<body>
+    <br>
+    <div class=" container">
+        <div class="row"> 
+        <div class= "col-md-3">
+            <div class="card card-body h-100 border-info" id="profile-wrapper">
+              <img id="profile-pic" src="{% static 'images/profile - Copy.jpg' %}" > 
+              <br> 
+              <h4> Hi I'm Rojina !</h4>
+              <p>I love coding, doing research and designing</p>
+            </div>
+            </div>
+
+            <div class="col-md-9 ">
+                 <div class="card card-body h-100 border-info">
+                    <h4>About ME </h4>
+					<hr>
+					<p>I’m a final-year student with a strong passion for software development and problem-solving. Ever since I wrote my first “Hello World” program, I’ve been fascinated by how code can bring ideas to life.</p>
+
+					<p>I am currently in the learning phase of my journey as a developer. Without any formal experience yet, I have explored coding through small exercises and practice projects that have helped me understand programming concepts. I am eager to learn new technologies, take on challenges, and grow into a professional developer.</p>
+
+					
+
+					<ul class="social-links">
+						<li><img class="social" src="{% static 'images/facebookicon.png' %}"></li>
+						<li><img class="social" src="{% static 'images/linkdenicon.png' %}"></li>
+						<li><img class="social" src="{% static 'images/GitHublogo.png' %}"></li>
+						
+					</ul>
+                 </div>
+            </div>
+        </div>
+        <br>
+         <div class="row"> 
+        <div class= "col-md-6">
+            <div class="card card-body h-100">
+             <h5>Projects</h5>
+					<hr>
+					<p>Designed and developed several projects to practice my development and design skills, including UI/UX designs, a personal portfolio website built with Django, and various college assignment projects. These projects helped me gain hands-on experience with front-end and back-end development, responsive design, and user interface planning.</p>
+					
+            </div>
+            </div>
+
+            <div class="col-md-6">
+                 <div class="card card-body h-100">
+                    <h5>What I Know</h5>
+					<hr>
+					<p>Python, Django (basics), Java, MySQL, HTML/CSS, JavaScript, responsive design, Figma, UI/UX design, Microsoft Office — plus many more tools I’m excited to learn and experiment with! ;)</p>
+					
+                    <p>PS: Working on React</p>
+                 </div>
+            </div>
+        </div>
+        <br>
+
+         <div class="row"> 
+        <div class= "col-md-6">
+            <div class="card card-body h-100">
+              <h5>How I Learn</h5>
+					<hr>
+					<p>I learn best by trying things out. I experiment with small projects, break the code to see how it works, and use documentation as a guide. Hands-on practice helps me understand concepts more deeply.</p>
+
+					<p>I can learn just about anything by having a final product to tear apart piece by piece. I break the code where I need to figure out why things work the way they do. Documentation is just a reference.</p>  
+            </div>
+            </div>
+
+            <div class="col-md-6">
+                 <div class="card card-body h-100">
+                <h5>Career Goals</h5>
+				<hr>
+				<p>I am currently in the learning phase of my developer journey and enjoy building small projects to strengthen my skills. My goal is to join a team where I can contribute, collaborate, and learn from more experienced developers while continuing to grow professionally.</p>
+				
+  
+                 </div>
+            </div>
+        </div>
+        <br>
+    </div>
+    
+</body>
+</html>
